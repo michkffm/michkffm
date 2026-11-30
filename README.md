@@ -56,7 +56,7 @@ Die Welt der Softwareentwicklung verändert sich ständig – genau das begeiste
 <img src="https://raw.githubusercontent.com/michkffm/michkffm/4c036993d4d719197f863691e59b300186487036/assets/mariadb-card.svg" width="42" height="42" alt="MariaDB" title="MariaDB">
 <img src="https://raw.githubusercontent.com/michkffm/michkffm/4c036993d4d719197f863691e59b300186487036/assets/docker-card.svg" width="42" height="42" alt="Docker" title="Docker">
 <img src="assets/dockerfile-icon.svg" width="42" height="42" alt="Dockerfile" title="Dockerfile">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/bash/bash-original.svg" width="42" height="42" alt="Shell (Bash)" title="Shell (Bash)">
+<img src="assets/bash-shell-icon.svg" width="42" height="42" alt="Shell (Bash)" title="Shell (Bash)">
 <img src="assets/plpgsql-icon.svg" width="42" height="42" alt="PL/pgSQL" title="PL/pgSQL">
 </p>
 
@@ -77,6 +77,10 @@ Die Welt der Softwareentwicklung verändert sich ständig – genau das begeiste
 
 
 ## Ausgewählte Projekte
+
+[![Notch-Pilot · Swift / SwiftUI / macOS](assets/project-Notch-Pilot-de.gif)](https://github.com/michkffm/Notch-Pilot)
+
+[![Frankfurt-Rundgang · JavaScript / Three.js / WebGL](assets/project-Frankfurt-Rundgang-de.gif)](https://github.com/michkffm/frankfurt-comic)
 
 [![Ehrenamtsplaner — Expo / React Native / TypeScript / Supabase](assets/Ehrenamtsplaner-de.gif)](https://github.com/michkffm/ehrenamtsplaner)
 
