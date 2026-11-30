@@ -53,6 +53,19 @@ class LanguageTests(unittest.TestCase):
             self.assertEqual(root.tag, '{http://www.w3.org/2000/svg}svg')
             self.assertNotIn('<script', svg)
 
+    def test_dockerfile_shell_and_plpgsql_have_distinct_bar_and_legend_colors(self):
+        ns = {'svg': 'http://www.w3.org/2000/svg'}
+        data = Counter({'PLpgSQL': 7, 'Shell': 5, 'Dockerfile': 3})
+        expected = ['#c084fc', '#4ade80', '#22d3ee']
+        for language in ('de', 'en'):
+            with self.subTest(language=language):
+                root = ElementTree.fromstring(chart(data, 1, date(2026, 11, 30), language))
+                bar = root.find(".//svg:g[@clip-path='url(#bar)']", ns)
+                self.assertIsNotNone(bar)
+                self.assertEqual([r.attrib['fill'] for r in bar.findall('svg:rect', ns)], expected)
+                self.assertEqual([c.attrib['fill'] for c in root.findall('.//svg:circle', ns)], expected)
+                self.assertEqual(len(set(expected)), 3)
+
 
 if __name__ == '__main__':
     unittest.main()
