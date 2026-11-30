@@ -34,6 +34,7 @@ Die Welt der Softwareentwicklung verändert sich ständig – genau das begeiste
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" title="TypeScript">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/swift/swift-original.svg" width="42" height="42" alt="Swift" title="Swift">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" title="HTML5">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" title="CSS3">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="42" height="42" alt="React" title="React">
@@ -60,10 +61,10 @@ Die Welt der Softwareentwicklung verändert sich ständig – genau das begeiste
 | --- | --- |
 | Frontend | HTML, CSS, JavaScript, TypeScript, React, React Router, Zustand, Bootstrap, Tailwind CSS |
 | Backend & APIs | Node.js, Express, Python, REST-APIs, WebSockets |
-| Mobile & plattformübergreifend | React Native, Expo, Expo Router · Web, Android, iOS |
-| Datenbanken & SQL | MongoDB, Mongoose, MySQL, PostgreSQL, SQLite, MariaDB · SQL (Abfragesprache) |
+| Mobile & plattformübergreifend | React Native, Expo, Expo Router · Web, Android, iOS · Swift (macOS) |
+| Datenbanken & SQL | MongoDB, Mongoose, MySQL, PostgreSQL, SQLite, MariaDB · SQL (Abfragesprache), PL/pgSQL |
 | Backend-Dienste | Supabase Auth, PostgreSQL & Storage, Cloudinary, Resend |
-| Entwicklung & Werkzeuge | Git, GitHub, GitHub Actions, Azure DevOps, Docker, Vite, ESLint |
+| Entwicklung & Werkzeuge | Git, GitHub, GitHub Actions, Azure DevOps, Docker, Dockerfile, Shell, Vite, ESLint |
 | Cloud & DevOps | Microsoft Azure, Azure DevOps, AWS (Amazon Web Services), Vercel, Render |
 | Interaktive 3D-Welten | Three.js, React Three Fiber, Rapier |
 
