@@ -1,40 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-labelledby="title desc">
 <title id="title">Meine Sprachen im Code</title>
-<desc id="desc">11 öffentliche Original-Repositories · Codegröße in Bytes. TypeScript: 33.0%, JavaScript: 29.0%, Swift: 12.6%, Python: 11.9%, CSS: 10.1%, HTML: 1.5%, PLpgSQL: 1.4%, Shell: 0.4%, Dockerfile: 0.1%</desc>
+<desc id="desc">11 öffentliche Original-Repositories · Codegröße in Bytes. TypeScript: 31.6%, JavaScript: 27.8%, Swift: 16.0%, Python: 11.7%, CSS: 9.7%, HTML: 1.4%, PLpgSQL: 1.4%, Shell: 0.4%, Dockerfile: 0.0%</desc>
 <rect x="1" y="1" width="758" height="478" rx="18" fill="#0d1117" stroke="#30363d"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="28" y="40" fill="#f0f6fc" font-size="22" font-weight="700">Meine Sprachen im Code</text>
 <text x="28" y="65" fill="#a5b1bf" font-size="13">11 öffentliche Original-Repositories · Codegröße in Bytes</text>
 <defs><clipPath id="bar"><rect x="28" y="86" width="704" height="14" rx="7"/></clipPath></defs>
 <g clip-path="url(#bar)">
-<rect x="28.000" y="86" width="232.014" height="14" fill="#3178c6"/>
-<rect x="260.014" y="86" width="204.230" height="14" fill="#f1e05a"/>
-<rect x="464.243" y="86" width="88.989" height="14" fill="#73bcae"/>
-<rect x="553.233" y="86" width="84.033" height="14" fill="#f0a44b"/>
-<rect x="637.266" y="86" width="71.183" height="14" fill="#563d7c"/>
-<rect x="708.448" y="86" width="10.588" height="14" fill="#e34c26"/>
-<rect x="719.036" y="86" width="10.067" height="14" fill="#c084fc"/>
-<rect x="729.103" y="86" width="2.592" height="14" fill="#4ade80"/>
-<rect x="731.695" y="86" width="0.305" height="14" fill="#22d3ee"/>
+<rect x="28.000" y="86" width="222.407" height="14" fill="#3178c6"/>
+<rect x="250.407" y="86" width="195.774" height="14" fill="#f1e05a"/>
+<rect x="446.181" y="86" width="112.619" height="14" fill="#73bcae"/>
+<rect x="558.800" y="86" width="82.103" height="14" fill="#f0a44b"/>
+<rect x="640.904" y="86" width="68.235" height="14" fill="#563d7c"/>
+<rect x="709.139" y="86" width="10.149" height="14" fill="#e34c26"/>
+<rect x="719.288" y="86" width="9.650" height="14" fill="#c084fc"/>
+<rect x="728.938" y="86" width="2.769" height="14" fill="#4ade80"/>
+<rect x="731.707" y="86" width="0.293" height="14" fill="#22d3ee"/>
 </g>
 <circle cx="35" cy="130" r="5" fill="#3178c6"/>
 <text x="52" y="135" fill="#f0f6fc" font-size="15">TypeScript</text>
-<text x="732" y="135" fill="#c9d1d9" font-size="15" text-anchor="end">33,0 %</text>
+<text x="732" y="135" fill="#c9d1d9" font-size="15" text-anchor="end">31,6 %</text>
 <circle cx="35" cy="164" r="5" fill="#f1e05a"/>
 <text x="52" y="169" fill="#f0f6fc" font-size="15">JavaScript</text>
-<text x="732" y="169" fill="#c9d1d9" font-size="15" text-anchor="end">29,0 %</text>
+<text x="732" y="169" fill="#c9d1d9" font-size="15" text-anchor="end">27,8 %</text>
 <circle cx="35" cy="198" r="5" fill="#73bcae"/>
 <text x="52" y="203" fill="#f0f6fc" font-size="15">Swift</text>
-<text x="732" y="203" fill="#c9d1d9" font-size="15" text-anchor="end">12,6 %</text>
+<text x="732" y="203" fill="#c9d1d9" font-size="15" text-anchor="end">16,0 %</text>
 <circle cx="35" cy="232" r="5" fill="#f0a44b"/>
 <text x="52" y="237" fill="#f0f6fc" font-size="15">Python</text>
-<text x="732" y="237" fill="#c9d1d9" font-size="15" text-anchor="end">11,9 %</text>
+<text x="732" y="237" fill="#c9d1d9" font-size="15" text-anchor="end">11,7 %</text>
 <circle cx="35" cy="266" r="5" fill="#563d7c"/>
 <text x="52" y="271" fill="#f0f6fc" font-size="15">CSS</text>
-<text x="732" y="271" fill="#c9d1d9" font-size="15" text-anchor="end">10,1 %</text>
+<text x="732" y="271" fill="#c9d1d9" font-size="15" text-anchor="end">9,7 %</text>
 <circle cx="35" cy="300" r="5" fill="#e34c26"/>
 <text x="52" y="305" fill="#f0f6fc" font-size="15">HTML</text>
-<text x="732" y="305" fill="#c9d1d9" font-size="15" text-anchor="end">1,5 %</text>
+<text x="732" y="305" fill="#c9d1d9" font-size="15" text-anchor="end">1,4 %</text>
 <circle cx="35" cy="334" r="5" fill="#c084fc"/>
 <text x="52" y="339" fill="#f0f6fc" font-size="15">PLpgSQL</text>
 <text x="732" y="339" fill="#c9d1d9" font-size="15" text-anchor="end">1,4 %</text>
@@ -43,5 +43,5 @@
 <text x="732" y="373" fill="#c9d1d9" font-size="15" text-anchor="end">0,4 %</text>
 <circle cx="35" cy="402" r="5" fill="#22d3ee"/>
 <text x="52" y="407" fill="#f0f6fc" font-size="15">Dockerfile</text>
-<text x="732" y="407" fill="#c9d1d9" font-size="15" text-anchor="end">0,1 %</text>
-<text x="28" y="457" fill="#a5b1bf" font-size="12">Aktualisiert: 2026-11-30 · UTC</text></g></svg>
+<text x="732" y="407" fill="#c9d1d9" font-size="15" text-anchor="end">0,0 %</text>
+<text x="28" y="457" fill="#a5b1bf" font-size="12">Aktualisiert: 2026-12-02 · UTC</text></g></svg>
