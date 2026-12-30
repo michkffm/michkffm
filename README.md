@@ -82,6 +82,17 @@ Die Welt der Softwareentwicklung verändert sich ständig – genau das begeiste
 
 [![Frankfurt-Rundgang · JavaScript / Three.js / WebGL](assets/project-Frankfurt-Rundgang-de.gif)](https://github.com/michkffm/frankfurt-comic)
 
+[![Bewerbungs-KI · JavaScript / Node.js / Ollama](assets/project-Bewerbungs-KI-de.gif)](https://michael-koch-portfolio.vercel.app/bewerbungs-ki-demo/index.html)
+
+<details>
+<summary>Vorschau mit fiktiven Daten</summary>
+
+[![Vorschau mit fiktiven Daten](assets/bewerbungs-ki-demo-de.png)](https://michael-koch-portfolio.vercel.app/bewerbungs-ki-demo/index.html)
+
+[Privates Repository](https://github.com/michkffm/ki-bewerbungsassistent)
+
+</details>
+
 [![Ehrenamtsplaner — Expo / React Native / TypeScript / Supabase](assets/Ehrenamtsplaner-de.gif)](https://github.com/michkffm/ehrenamtsplaner)
 
 [![HeartPulse · Expo / React Native / iOS / Android](assets/project-HeartPulse-de.gif)](https://github.com/michkffm/Dating-App-IOS-Android)

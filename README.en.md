@@ -86,6 +86,17 @@ The world of software development is constantly evolving, and that is exactly wh
 
 [![Frankfurt Walking Tour · JavaScript / Three.js / WebGL](assets/project-Frankfurt-Rundgang-en.gif)](https://github.com/michkffm/frankfurt-comic)
 
+[![Application AI · JavaScript / Node.js / Ollama](assets/project-Bewerbungs-KI-en.gif)](https://michael-koch-portfolio.vercel.app/bewerbungs-ki-demo/index.html?lang=en)
+
+<details>
+<summary>Preview with fictional data</summary>
+
+[![Preview with fictional data](assets/bewerbungs-ki-demo-en.png)](https://michael-koch-portfolio.vercel.app/bewerbungs-ki-demo/index.html?lang=en)
+
+[Private repository](https://github.com/michkffm/ki-bewerbungsassistent)
+
+</details>
+
 [![Volunteer Planner — Expo / React Native / TypeScript / Supabase](assets/Ehrenamtsplaner-en.gif)](https://github.com/michkffm/ehrenamtsplaner)
 
 [![HeartPulse · Expo / React Native / iOS / Android](assets/project-HeartPulse-en.gif)](https://github.com/michkffm/Dating-App-IOS-Android)
